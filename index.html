@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>My Photo Gallery</h1>
+    <p>30 moments to explore. Click a photo for a closer look.</p>
+  </header>
+
+  <main>
+    <section id="gallery" aria-label="Photo gallery"></section>
+  </main>
+
+  <dialog id="viewer" aria-label="Enlarged photo">
+    <button id="close" aria-label="Close photo">Close ✕</button>
+    <img id="large-photo" alt="">
+    <div class="controls">
+      <button id="previous">← Previous</button>
+      <span id="counter"></span>
+      <button id="next">Next →</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>Photos provided by Lorem Picsum · CMPS 570</p>
+  </footer>
+</body>
+</html>
