@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f3ee;
+  color: #25382c;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 48px 20px 30px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 6vw, 56px);
+}
+
+header p {
+  color: #586458;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.photo {
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 10px;
+  background: #dce2d8;
+  cursor: pointer;
+  aspect-ratio: 4 / 3;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.photo:hover img {
+  transform: scale(1.04);
+}
+
+button:focus-visible {
+  outline: 3px solid #b4572d;
+  outline-offset: 4px;
+}
+
+dialog {
+  width: min(1000px, 94vw);
+  max-height: 94vh;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #18251d;
+  color: white;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 85%);
+}
+
+#close {
+  display: block;
+  margin-left: auto;
+  margin-bottom: 12px;
+}
+
+#large-photo {
+  display: block;
+  width: 100%;
+  height: 65vh;
+  object-fit: contain;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+dialog button {
+  padding: 10px 16px;
+  border: 1px solid #a6b3a9;
+  border-radius: 6px;
+  background: transparent;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  color: #586458;
+  font-size: 13px;
+}
+
+@media (max-width: 800px) {
+  #gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  #gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo img {
+    transition: none;
+  }
+}
